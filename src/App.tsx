@@ -1,9 +1,7 @@
 
-import { User } from "./components/UserProfileCard/User";
+import { User } from "./components/UserProfileCard/UserProfileCard";
 import { ProductDisplay } from "./components/ProductDisplay/ProductDisplay";
 import { AlertBox } from "./components/AlertBox/AlertBox";
-
-
 //Sample user data
 const user = {
   id: '1',
@@ -43,7 +41,11 @@ export default function App() {
         showEmail={true}
         showRole={true}
         onEdit={(userId) => alert(`Editing user ${userId}`)}
-      ></User>
+      >
+        <div className="text-sm text-gray-500">
+    Last login: 2 hours ago
+  </div>
+      </User>
 
       <ProductDisplay
         product={product}
