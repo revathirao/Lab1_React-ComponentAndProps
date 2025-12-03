@@ -12,6 +12,7 @@ export function ProductDisplay(props:ProductDisplayProps){
 
 return(
 <div className="product-card">
+  
     {product.imageUrl && (
         <img
           src={product.imageUrl}

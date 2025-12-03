@@ -8,11 +8,7 @@ const App = () => {
   const [showAlert, setShowAlert] = useState(false);
   const [cartItems, setCartItems] = useState<string[]>([]);
  
-  const handleAddToCart = (productId: string) => {
-    setCartItems([...cartItems, productId]);
-    setShowAlert(true);
-  };
- 
+
   return (
     <div className="p-4">
       {showAlert && (
