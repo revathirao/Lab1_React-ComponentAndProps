@@ -1,8 +1,8 @@
 import type { ProductDisplayProps } from "../../types";
 
 
-export function ProductDisplay(props:ProductDisplayProps){
-   const {
+export function ProductDisplay(props: ProductDisplayProps) {
+  const {
     product,
     showDescription = true,
     showStockStatus = true,
@@ -10,10 +10,10 @@ export function ProductDisplay(props:ProductDisplayProps){
     children
   } = props;
 
-return(
-<div className="product-card">
-  
-    {product.imageUrl && (
+  return (
+    <div className="product-card">
+
+      {product.imageUrl && (
         <img
           src={product.imageUrl}
           alt={product.name}
@@ -23,10 +23,10 @@ return(
 
       <h2> {product.name}</h2>
       <p>${product.price.toFixed(2)}</p>
-         {showDescription && <p>{product.description}</p>}
+      {showDescription && <p>{product.description}</p>}
 
-  
- {showStockStatus && (
+
+      {showStockStatus && (
         <p style={{ color: product.inStock ? "green" : "red" }}>
           {product.inStock ? "In Stock" : "Out of Stock"}
         </p>
