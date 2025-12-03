@@ -1,8 +1,7 @@
-// components/AlertBox/AlertBox.tsx
 // import React from 'react';
 import { UserProfileCardProps } from '../../types';
 
-export function User(props: UserProfileCardProps) {
+export default function User(props: UserProfileCardProps) {
   const { user, showEmail = true, showRole = true, onEdit, children } = props;
 
   // Avatar
