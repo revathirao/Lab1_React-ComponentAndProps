@@ -35,11 +35,14 @@ export  function User(props: UserProfileCardProps) {
 
   return (
     <div className="user-card">
+     <div className="User-Avatar-Text-wrapper"> 
       {avatar}
+      <div className="user-text-content"> 
       <h2 className="user-card-name">{user.name}</h2>
       {email}
       {role}
-      {children}
+     </div>
+     </div>
       {editButton}
       {children}
     </div>

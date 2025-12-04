@@ -48,7 +48,7 @@ export default function App() {
           showRole={true}
           onEdit={(userId) => alert(`Editing user ${userId}`)}
       >
-        <div className="text-sm text-gray-500">
+        <div className="text-sm text-gray-500 text-center w-full">
           Last login: 2 hours ago
         </div>
       </User>
