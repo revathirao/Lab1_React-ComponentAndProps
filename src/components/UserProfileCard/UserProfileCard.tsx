@@ -1,7 +1,6 @@
-// import React from 'react';
 import { UserProfileCardProps } from '../../types';
 
-export  function User(props: UserProfileCardProps) {
+export function User(props: UserProfileCardProps) {
   const { user, showEmail = true, showRole = true, onEdit, children } = props;
 
   // Avatar
@@ -35,14 +34,14 @@ export  function User(props: UserProfileCardProps) {
 
   return (
     <div className="user-card">
-     <div className="User-Avatar-Text-wrapper"> 
-      {avatar}
-      <div className="user-text-content"> 
-      <h2 className="user-card-name">{user.name}</h2>
-      {email}
-      {role}
-     </div>
-     </div>
+      <div className="User-Avatar-Text-wrapper">
+        {avatar}
+        <div className="user-text-content">
+          <h2 className="user-card-name">{user.name}</h2>
+          {email}
+          {role}
+        </div>
+      </div>
       {editButton}
       {children}
     </div>
