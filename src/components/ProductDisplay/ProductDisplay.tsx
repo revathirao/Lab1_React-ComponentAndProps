@@ -21,21 +21,28 @@ export function ProductDisplay(props: ProductDisplayProps) {
         />
       )}
 
-      <h2> {product.name}</h2>
-      <p>${product.price.toFixed(2)}</p>
-      {showDescription && <p>{product.description}</p>}
+      <div className = "product-details" >
+      <h2><strong> {product.name}</strong></h2>
+      <p className = "product-price">${product.price.toFixed(2)}</p>
+      {showDescription && <p className= "product-description">{product.description}</p>}
 
 
       {showStockStatus && (
-        <p style={{ color: product.inStock ? "green" : "red" }}>
-          {product.inStock ? "In Stock" : "Out of Stock"}
+        // <p style={{ color: product.inStock ? "green" : "red" }}>
+        //   {product.inStock ? "In Stock" : "Out of Stock"}
+        // </p>
+
+        <p className={product.inStock ? "in-stock" : "out-of-stock"}>
+            {product.inStock ? "In Stock" : "Out of Stock"}
         </p>
       )}
-
+      </div>
       {children}
 
       {onAddToCart && (
-        <button onClick={() => onAddToCart(product.id)}>
+        <button 
+        className="user-card-add-cart"
+          onClick={() => onAddToCart(product.id)}>
           Add to Cart
         </button>
       )}

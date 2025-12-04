@@ -3,7 +3,11 @@ import { User } from "./components/UserProfileCard/UserProfileCard";
 import { ProductDisplay } from "./components/ProductDisplay/ProductDisplay";
 import { AlertBox } from "./components/AlertBox/AlertBox";
 import avatarImage from './assets/images/avatar.jpg';
+import headphoneImage from "./assets/images/headphone.jpg";
+
 import "./App.css";
+
+
 //Sample user data
 const user = {
   id: '1',
@@ -19,7 +23,7 @@ const product = {
   name: 'Wireless Headphones',
   price: 199.99,
   description: 'High-quality wireless headphones with noise cancellation.',
-  imageUrl: 'https://example.com/headphones.jpg',
+  imageUrl: headphoneImage,
   inStock: true
 };
 
@@ -29,9 +33,9 @@ export default function App() {
   return (
 
     // <div className="app-container">
-    <div className="app-container flex flex-col items-center justify-start w-full">
+    <div className="app-container flex flex-col items-center justify-start max-w-[900px] w-full mx-auto ">
 
-      <div className="flex justify-center w-full mt-6">
+
         <AlertBox
           type="success"
           message="Product added to cart!"
@@ -39,7 +43,6 @@ export default function App() {
         >
           <p className="text-sm">You can now continue using the application</p>
         </AlertBox>
-      </div>
       
       
       <User
